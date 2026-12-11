@@ -231,17 +231,15 @@ runs:
         description: "Initial bare dies shipped to customers"
         status: "delivery"
       - title: "First Packaged Parts Shipped"
-        date: "2026-11-20"
-        display_date: "20 November 2026 (expected)"
+        date: "2026-12-04"
+        display_date: "4 December 2026"
         description: "Initial chip-on-board packaged parts shipped"
         status: "delivery"
-        done: false
       - title: "Main Wafer Lot Returned"
-        date: "2026-12-10"
-        display_date: "10 December 2026 (expected)"
+        date: "2026-12-11"
+        display_date: "11 December 2026"
         description: "The first full lot of Run 2 wafers back from GlobalFoundries"
         status: "milestone"
-        done: false
       - title: "Main Lot Bare Dies Shipped"
         date: "2026-12-31"
         display_date: "31 December 2026 (expected)"
@@ -249,8 +247,8 @@ runs:
         status: "delivery"
         done: false
       - title: "Last Wafer Lot Returned"
-        date: "2027-01-15"
-        display_date: "15 January 2027 (expected)"
+        date: "2027-02-12"
+        display_date: "12 February 2027 (expected)"
         description: "The rest of the Run 2 wafers back from GlobalFoundries"
         status: "milestone"
         done: false
@@ -261,14 +259,14 @@ runs:
         status: "delivery"
         done: false
       - title: "Last Lot Bare Dies Shipped"
-        date: "2027-02-05"
-        display_date: "5 February 2027 (expected)"
+        date: "2027-03-05"
+        display_date: "5 March 2027 (expected)"
         description: "Bare dies from the last lot shipped to customers"
         status: "delivery"
         done: false
       - title: "Last Lot Packaged Parts Shipped"
-        date: "2027-02-26"
-        display_date: "26 February 2027 (expected)"
+        date: "2027-03-26"
+        display_date: "26 March 2027 (expected)"
         description: "Chip-on-board packaged parts from the last lot shipped"
         status: "delivery"
         done: false
