@@ -236,11 +236,10 @@ runs:
         description: "Initial chip-on-board packaged parts shipped"
         status: "delivery"
       - title: "Main Wafer Lot Returned"
-        date: "2026-12-10"
-        display_date: "10 December 2026 (expected)"
+        date: "2026-12-11"
+        display_date: "11 December 2026"
         description: "The first full lot of Run 2 wafers back from GlobalFoundries"
         status: "milestone"
-        done: false
       - title: "Main Lot Bare Dies Shipped"
         date: "2026-12-31"
         display_date: "31 December 2026 (expected)"
